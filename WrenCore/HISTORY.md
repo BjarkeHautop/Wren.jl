@@ -1,3 +1,7 @@
+# 0.2.1
+
+Compat bump for DensityInterface@1.
+
 # 0.2.0
 
 ## Breaking changes
