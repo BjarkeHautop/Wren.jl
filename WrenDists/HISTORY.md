@@ -1,3 +1,7 @@
+# 0.1.4
+
+Fix `BatchedTDist` sampling with multi-dimensional parameters, and `BatchedLogNormal` sampling under ReverseDiff and ForwardDiff.
+
 # 0.1.3
 
 Compat bump for DensityInterface@1.
